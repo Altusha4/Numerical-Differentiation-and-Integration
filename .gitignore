@@ -1,0 +1,37 @@
+# --- Python environment ---
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+checkpoint/
+out/
+.virtual_documents/
+
+# --- IntelliJ IDEA / PyCharm ---
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# --- Python compile files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Operating System files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Data and Logs ---
+*.log
+*.sqlite
